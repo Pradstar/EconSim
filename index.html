@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Stellar Fiscal Command 3D — Modular Three.js</title>
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+  </script>
+</head>
+<body style="display:flex;height:100vh;margin:0;background:#0b1120;color:#e5e7eb">
+  <div id="viewport" style="flex:1;position:relative"></div>
+  <aside id="hud" style="width:320px;overflow-y:auto;background:#111827;border-left:1px solid #1f2937"></aside>
+  <script type="module">
+    import * as THREE from 'three';
+    import { startSimulation } from './simulation/engine.js';
+    startSimulation(THREE, document.getElementById('viewport'), document.getElementById('hud'));
+  </script>
+</body>
+</html>
