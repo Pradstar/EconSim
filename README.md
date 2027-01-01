@@ -1,4 +1,3 @@
-# Stellar Fiscal Command 3D — Modular Three.js Edition
 
 ## Folder Architecture
 - `simulation/` – `engine.js`: world loop orchestrating economy, citizens, transport, buildings, rendering, and UI.
